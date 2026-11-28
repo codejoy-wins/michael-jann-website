@@ -1,16 +1,39 @@
-MICHAEL JANN • WEBSITE
-Extract the ZIP and open index.html. HTML, CSS, JavaScript, font, and pictures are local. Instagram and YouTube playback and the original contact form need internet access.
+MICHAEL JANN WEBSITE
 
-Hosting
-Upload the extracted folder to any static web host. No build command or dependencies. The _redirects file preserves the original /home and /cart paths on Netlify. On another host, configure equivalent redirects.
+LOCAL PREVIEW
+Open index.html with VS Code Live Server. You can preview the layout,
+reel gallery, film player, and contact form locally. Test actual form
+submissions on the deployed Netlify site.
 
-Inquiries
-By default the class and contact-form links open Michael’s existing form on the original Squarespace hostname, with its existing delivery and CAPTCHA. Keep that account active while using this route. Publishing inquiries open an email addressed to Michael.
+DEPLOYMENT
+Live site: https://michaeljann.netlify.app
+GitHub repository: codejoy-wins/michael-jann-website
+Branch: main
+Build command: leave blank
+Publish directory: .
 
-For an independent form on Netlify, enable form detection and deploy this folder. When Netlify registers the michael-jann-inquiry form, the site shows the form inline. Configure notifications to Michael’s inbox and send a test before closing Squarespace. The ZIP itself sends no messages.
+CONTACT FORM
+The on-site form uses Netlify Forms. It includes required fields, a
+hidden spam-trap field, and a confirmation page at /thanks.html.
 
-Reels
-All ten covers, captions, and reel links are included from the source site. This collection is curated and does not automatically sync. Each card opens an Instagram viewer with a direct-link fallback. The live-gallery link opens the original updating Squarespace gallery. If retiring Squarespace, replace that link with Michael’s Instagram reels profile. The featured reel’s 70K figure is the milestone supplied by Max.
+To deliver inquiries to Michael:
 
-Editing
-Edit index.html for text, captions, links, and contact details; notebook.css for the field notebook design and style.css for underlying layout; script.js for media viewers and inquiry-form behavior. The Leno recommendation is reproduced from Michael’s original site.
+1. Open the michaeljann project in Netlify. Under Forms, enable
+   form detection.
+2. Deploy the site after enabling detection. Confirm that the Forms
+   dashboard lists michael-jann-inquiry.
+3. Go to Project configuration > Notifications > Emails and webhooks
+   > Form submission notifications. Add an email notification for
+   michael-jann-inquiry and set the recipient to michael@michaeljann.com.
+4. Send a test from the live site. Confirm that the thank-you page
+   appears, the submission shows up in Netlify, and the message
+   reaches Michael's inbox.
+
+EDITING
+index.html         Page content, links, reel captions, and contact form
+style.css          Base styles and responsive layout
+notebook.css       Blue palette, book lettering layout, and quote styling
+script.js          Reel viewer, film player, portrait tilt, and animations
+thanks.html        Confirmation page after a successful form submission
+assets/            Photos, book lettering, fonts, and favicon
+_redirects         Netlify redirects for existing paths
