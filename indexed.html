@@ -1,48 +1,50 @@
 <!doctype html>
 <html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#203f36"><meta name="description" content="Michael Jann, Emmy-nominated Tonight Show comedy writer, on writing scenes that get a laugh. Explore his book Misbehave on Page One, his workshop, and his film Bug Therapy."><title>Michael Jann | Misbehave on Page One</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script><link rel="icon" href="assets/favicon.svg" type="image/svg+xml"><link rel="stylesheet" href="notebook.css">
 <style>
-  footer .site-credit {
-    color: #c6d0c8;
-    font: .875rem/1.7 var(--mono, monospace);
+  footer#contact { padding-bottom: 0; }
+  .studio-imprint {
+    margin: 2rem 0 0;
+    padding: .35rem 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: center;
+    column-gap: .55rem;
+    border-top: 1px solid #655e49;
+    background: #19201e;
+    color: #b8bcb5;
+    font: .8125rem/1.4 var(--mono, monospace);
   }
-  footer .site-credit a {
+  .studio-imprint a {
     display: inline-block;
-    padding: .15em .05em;
-    color: #e1e3da;
-    font: italic 600 1.18rem/1.45 Georgia, serif;
-    letter-spacing: .012em;
+    padding: .48rem 0;
+    color: #dfcc9f;
     text-decoration: none;
+    text-transform: uppercase;
     white-space: nowrap;
+    font: 600 .8125rem/1.4 Georgia, serif;
+    letter-spacing: .13em;
   }
-  footer .site-credit a:is(:hover, :focus-visible) { color: #f1d6a0; }
-  footer .site-credit a:focus-visible {
-    outline: 1px solid #e8cb90;
-    outline-offset: 4px;
+  .studio-imprint a:focus-visible {
+    outline: 1px solid #f4d891;
+    outline-offset: 2px;
     border-radius: 2px;
   }
   @supports (background-clip: text) {
-    footer .site-credit a {
-      background-image: linear-gradient(105deg, #becac5, #f2f1e9 27%, #d5dcd4 45%, #f6e8c8 57%, #cdae70 74%, #ecd7a9);
-      background-size: 230% 100%;
+    .studio-imprint a {
+      background-image: linear-gradient(106deg, #c4ccd0 5%, #f1f0e7 22%, #c9aa70 48%, #fce9b4 70%, #d1b47e 95%);
+      background-size: 165% 100%;
       background-position: left center;
       background-clip: text;
       color: transparent;
-      filter: drop-shadow(0 1px 0 #183329);
     }
-    footer .site-credit a:is(:hover, :focus-visible) {
-      background-position: right center;
-      color: transparent;
-    }
+    .studio-imprint a:is(:hover, :focus-visible) { background-position: right center; }
     @media (prefers-reduced-motion: no-preference) {
-      footer .site-credit a { transition: background-position 680ms ease-in-out; }
+      .studio-imprint a { transition: background-position .55s ease-out; }
     }
   }
   @media (forced-colors: active) {
-    footer .site-credit a, footer .site-credit a:is(:hover, :focus-visible) {
-      background: none;
-      color: LinkText;
-      filter: none;
-    }
+    .studio-imprint a { background: none; color: LinkText; }
   }
 </style>
 </head>
@@ -155,6 +157,6 @@ I make these reels to share the screenwriting lessons I wish somebody had taught
 <section class="film" id="film"><div class="wrap film-grid"><div><p class="label">The animated short</p><h2>Bug Therapy</h2><p>Meet Citronella, a mosquito who faints at the sight of blood. Written and produced by Michael Jann and Michele Jourdan, with Meghan Trainor, Dr. Phil, Sterling K. Brown, Jay Leno and Tom Green.</p><a class="textlink" href="https://www.youtube.com/watch?v=U6n7aMfxKec">Watch on YouTube</a></div><a class="film-screen" id="film-player" href="https://www.youtube.com/watch?v=U6n7aMfxKec" aria-label="Play the Bug Therapy video"><img src="assets/bug-therapy.jpg" alt="Bug Therapy video thumbnail" loading="lazy"><span class="play">▶</span></a></div></section>
 <section class="wrap bio" id="about"><div><p class="label">About Michael</p><h2>Behind the jokes.</h2><p>Michael Jann is an Emmy-nominated late-night comedy writer for <i>The Tonight Show with Jay Leno</i> and <i>The Tonight Show Starring Jimmy Fallon</i>.</p><p>At UCLA Extension he teaches “How To Write Funny Compelling Scripts That Don’t Suck.” His forthcoming book, <i>Misbehave on Page One</i>, grew out of that class and collects ten of his “no-one-else-teaches-this” insights.</p><p>Before comedy, Michael majored in wildlife biology. Today he lives in Austin, Texas, with his wife and writing partner, Michele Jourdan.</p><p><i>“Michele’s the smart one; Mike's the pretty one.”</i></p></div><figure><img loading="lazy" src="assets/original-12.jpg" alt="Michael and Michele sharing a laugh outdoors"><figcaption>Michael Jann &amp; Michele Jourdan</figcaption></figure></section>
 </main><footer id="contact"><div class="wrap"><p class="label">Contact Michael</p><h2>Got a good line?</h2><a class="email" href="mailto:michael@michaeljann.com">michael@michaeljann.com</a><form id="inquiry" name="michael-jann-inquiry" method="POST" data-netlify="true" netlify-honeypot="website" action="thanks.html" hidden>
-<h3>Write to Michael</h3><div class="form-fields"><label>First name<input name="first-name" autocomplete="given-name" required></label><label>Last name<input name="last-name" autocomplete="family-name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label><label>Questions &amp; comments<textarea name="message" rows="4"></textarea></label></div><label hidden>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label><button class="button light" type="submit">Send inquiry</button></form><div class="footlinks"><a href="https://bamboo-krill-tgzd.squarespace.com/home#block-3d1a8d2d1b5dfa56337a">Contact form</a><a href="https://www.instagram.com/michaellawrencejann/">Instagram</a><a href="https://www.facebook.com/profile.php?id=61591398197732">Facebook</a><a href="https://michaeljann.substack.com/">Substack</a><a href="#book">Back to top</a></div></div><p class="wrap site-credit">Webpage powered by <a href="https://maxjann.com/web">Jann Software</a></p></footer>
+<h3>Write to Michael</h3><div class="form-fields"><label>First name<input name="first-name" autocomplete="given-name" required></label><label>Last name<input name="last-name" autocomplete="family-name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label><label>Questions &amp; comments<textarea name="message" rows="4"></textarea></label></div><label hidden>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label><button class="button light" type="submit">Send inquiry</button></form><div class="footlinks"><a href="https://bamboo-krill-tgzd.squarespace.com/home#block-3d1a8d2d1b5dfa56337a">Contact form</a><a href="https://www.instagram.com/michaellawrencejann/">Instagram</a><a href="https://www.facebook.com/profile.php?id=61591398197732">Facebook</a><a href="https://michaeljann.substack.com/">Substack</a><a href="#book">Back to top</a></div></div><p class="studio-imprint">Site by <a href="https://www.maxjann.com/web">Jann Software</a></p></footer>
 <dialog id="viewer" aria-labelledby="reel-title"><div class="modalbar"><strong id="reel-title">Reel</strong><button id="close" aria-label="Close reel">Close ×</button></div><div id="embed"></div><div class="modalfoot"><a id="direct">Open on Instagram</a><details><summary>Read caption</summary><p id="caption"></p></details></div></dialog>
 </body></html>
