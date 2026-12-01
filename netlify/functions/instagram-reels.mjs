@@ -47,7 +47,10 @@ async function fromBehold(feedUrl) {
   if (!Array.isArray(feed?.posts)) throw new Error('Missing Behold posts');
 
   return feed.posts
-    .filter(post => post?.isReel === true)
+    .filter(post => post?.isReel === true || (
+  post?.mediaType === 'VIDEO' &&
+  /^https:\/\/(?:www\.)?instagram\.com\/reel\//.test(post.permalink)
+))
     .map(post => makeReel(
       post.permalink,
       post.sizes?.medium?.mediaUrl || post.thumbnailUrl,
