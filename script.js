@@ -1,5 +1,9 @@
 const viewer = document.querySelector('#viewer');
 const embed = document.querySelector('#embed');
+const shelf = document.querySelector('#reel-shelf');
+const shelfTools = document.querySelector('.shelf-tools');
+const shelfButtons = shelfTools.querySelectorAll('button');
+const motion = matchMedia('(prefers-reduced-motion: no-preference)');
 
 function player(url, title) {
   const frame = document.createElement('iframe');
@@ -11,28 +15,34 @@ function player(url, title) {
   return frame;
 }
 
-// Open a reel with its caption and a direct link to Instagram.
-document.querySelectorAll('.card').forEach(card => {
-  card.addEventListener('click', event => {
-    if (
-      !viewer.showModal ||
-      event.ctrlKey ||
-      event.metaKey ||
-      event.shiftKey ||
-      event.altKey
-    ) return;
+// One listener on the shelf works for both the original and updated cards.
+shelf.addEventListener('click', event => {
+  const card = event.target.closest('a.card');
 
-    event.preventDefault();
+  if (
+    !card ||
+    !viewer.showModal ||
+    event.ctrlKey ||
+    event.metaKey ||
+    event.shiftKey ||
+    event.altKey
+  ) return;
 
-    const title = card.querySelector('span').textContent;
-    document.querySelector('#reel-title').textContent = title;
-    document.querySelector('#caption').textContent = card.dataset.caption;
-    document.querySelector('#direct').href = card.href;
-    viewer.querySelector('details').open = false;
+  event.preventDefault();
 
-    embed.replaceChildren(player(card.href + 'embed/', title + ' on Instagram'));
-    viewer.showModal();
-  });
+  const title = card.querySelector('span').textContent;
+  const caption = card.dataset.caption || '';
+  const details = viewer.querySelector('details');
+
+  document.querySelector('#reel-title').textContent = title;
+  document.querySelector('#caption').textContent = caption;
+  document.querySelector('#direct').href = card.href;
+
+  details.open = false;
+  details.hidden = !caption.trim();
+
+  embed.replaceChildren(player(card.href + 'embed/', title + ' on Instagram'));
+  viewer.showModal();
 });
 
 document.querySelector('#close').addEventListener('click', () => viewer.close());
@@ -65,7 +75,6 @@ document.querySelector('#film-player').addEventListener('click', event => {
 });
 
 // Tilt Michael's portrait slightly as the mouse moves across it.
-const motion = matchMedia('(prefers-reduced-motion: no-preference)');
 const photo = document.querySelector('.field-photo');
 
 photo.addEventListener('pointermove', event => {
@@ -81,10 +90,6 @@ photo.addEventListener('pointerleave', () => {
 });
 
 // Move through the reel shelf one visible shelf-width at a time.
-const shelf = document.querySelector('#reel-shelf');
-const shelfTools = document.querySelector('.shelf-tools');
-const shelfButtons = shelfTools.querySelectorAll('button');
-
 function syncShelf() {
   const max = shelf.scrollWidth - shelf.clientWidth;
   shelfTools.hidden = max < 2;
@@ -116,3 +121,90 @@ if ('IntersectionObserver' in window && motion.matches) {
 
   document.querySelectorAll('main h2').forEach(el => observer.observe(el));
 }
+
+// Keep the hand-written titles for reels already featured in the HTML.
+const originalTitles = new Map(
+  Array.from(shelf.querySelectorAll('a.card'), card => [
+    new URL(card.href).pathname.replace(/\/$/, ''),
+    card.querySelector('span').textContent
+  ])
+);
+
+async function prepareReelCard(reel, index) {
+  const url = new URL(reel.url);
+  const thumbnail = new URL(reel.thumbnail);
+  const path = url.pathname.replace(/\/$/, '');
+
+  if (
+    url.protocol !== 'https:' ||
+    !['instagram.com', 'www.instagram.com'].includes(url.hostname) ||
+    !/^\/reel\/[A-Za-z0-9_-]+$/.test(path) ||
+    thumbnail.protocol !== 'https:' ||
+    typeof reel.caption !== 'string'
+  ) {
+    throw new Error('Incomplete reel data.');
+  }
+
+  const caption = reel.caption.trim();
+  const firstLine = caption.split(/\r?\n/, 1)[0];
+  const shortTitle = firstLine.length > 75
+    ? firstLine.slice(0, 72).trimEnd() + '…'
+    : firstLine;
+
+  const card = document.createElement('a');
+  card.className = 'card';
+  card.href = 'https://www.instagram.com' + path + '/';
+  card.dataset.caption = caption;
+
+  const label = document.createElement('span');
+  label.textContent = originalTitles.get(path) || shortTitle || `Reel ${index + 1}`;
+
+  const image = new Image();
+  image.alt = '';
+  image.src = thumbnail.href;
+  await image.decode();
+
+  card.append(image, label);
+  return card;
+}
+
+async function refreshReelShelf() {
+  if (location.protocol === 'file:') return;
+
+  const controller = new AbortController();
+  const timeout = window.setTimeout(() => controller.abort(), 15000);
+
+  try {
+    const response = await fetch('/.netlify/functions/instagram-reels', {
+      headers: { Accept: 'application/json' },
+      signal: controller.signal
+    });
+
+    if (!response.ok) return;
+
+    const feed = await response.json();
+    if (feed?.ready !== true || !Array.isArray(feed.reels) || !feed.reels.length) {
+      return;
+    }
+
+    const cards = await Promise.all(feed.reels.slice(0, 10).map(prepareReelCard));
+
+    // If loading took too long or someone is using the shelf, keep this visit stable.
+    if (
+      controller.signal.aborted ||
+      viewer.open ||
+      shelf.contains(document.activeElement) ||
+      shelf.scrollLeft > 1
+    ) return;
+
+    // This is the only point where the original cards are replaced.
+    shelf.replaceChildren(...cards);
+    syncShelf();
+  } catch {
+    // The hardcoded cards are already on screen and remain fully interactive.
+  } finally {
+    window.clearTimeout(timeout);
+  }
+}
+
+refreshReelShelf();
