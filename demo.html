@@ -1,0 +1,285 @@
+<!doctype html>
+<html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><meta name="theme-color" content="#101216"><meta name="description" content="Michael Jann, Emmy-nominated Tonight Show comedy writer, on writing scenes that get a laugh. Explore his book Misbehave on Page One, his workshop, and his film Bug Therapy."><title>Michael Jann | Misbehave on Page One</title><link rel="stylesheet" href="style.css"><script defer src="script.js"></script><link rel="icon" href="assets/favblue.svg" type="image/svg+xml"><link rel="stylesheet" href="notebook.css">
+<style>
+  footer#contact { padding-bottom: 0; }
+  .studio-imprint {
+    margin: 2rem 0 0;
+    padding: .35rem 1rem;
+    display: flex;
+    flex-wrap: wrap;
+    align-items: baseline;
+    justify-content: center;
+    column-gap: .55rem;
+    border-top: 1px solid #4c5057;
+    background: #111215;
+    color: #bdc1c7;
+    font: .8125rem/1.4 var(--mono, monospace);
+  }
+  .studio-imprint a {
+    display: inline-block;
+    padding: .48rem 0;
+    color: #dfcc9f;
+    text-decoration: none;
+    text-transform: uppercase;
+    white-space: nowrap;
+    font: 600 .8125rem/1.4 Georgia, serif;
+    letter-spacing: .13em;
+  }
+  .studio-imprint a:focus-visible {
+    outline: 1px solid #f4d891;
+    outline-offset: 2px;
+    border-radius: 2px;
+  }
+  @supports (background-clip: text) {
+    .studio-imprint a {
+      background-image: linear-gradient(106deg, #c4ccd0 5%, #f1f0e7 22%, #c9aa70 48%, #fce9b4 70%, #d1b47e 95%);
+      background-size: 165% 100%;
+      background-position: left center;
+      background-clip: text;
+      color: transparent;
+    }
+    .studio-imprint a:is(:hover, :focus-visible) { background-position: right center; }
+    @media (prefers-reduced-motion: no-preference) {
+      .studio-imprint a { transition: background-position .55s ease-out; }
+    }
+  }
+  @media (forced-colors: active) {
+    .studio-imprint a { background: none; color: LinkText; }
+  }
+  .quote-section .quote-layout { display: block; }
+  .quote-section .recommendation { max-width: 52rem; margin-inline: auto; }
+  .quote-section .recommendation blockquote,
+  .quote-section .recommendation blockquote em { font-style: italic; }
+  .quote-section .recommendation blockquote em { display: block; }
+  .quote-section .quote-credit { text-align: right; font-size: clamp(1.4rem, 3vw, 2.4rem); }
+
+  /* The masthead, book introduction and career strip form the black opening. */
+  .mast.wrap, #book.cover, #book + .stats {
+    background: #101010;
+    color: #fafafa;
+  }
+  .mast.wrap { box-shadow: 0 0 0 100vmax #101010; clip-path: inset(0 -100vmax); }
+  .mast.wrap a, #book + .stats :is(b, span) { color: #fafafa; }
+  #book .hero-copy :is(.byline, .lead, .textlink) { color: #000; }
+  .mast.wrap .contactlink, #book .button {
+    background: #fafafa;
+    color: #101010;
+  }
+  #book .stamp { background: #101010; color: #bdd6ff; }
+  #book .book-title img { background: #fff; }
+  #mission {
+    padding-block: clamp(3rem, 7vw, 6rem);
+    background: #fff;
+    color: #17191c;
+  }
+  #mission .mission-copy { max-width: 64ch; }
+  #mission h2 {
+    margin: 0 0 1.5rem;
+    font: bold clamp(1.65rem, 4vw, 2.8rem)/1.12 "Courier New", monospace;
+    letter-spacing: -.045em;
+  }
+  #mission p { margin: 1em 0 0; line-height: 1.65; color: inherit; }
+  #mission .mission-lesson {
+    margin-block: 1.25rem;
+    padding-inline-start: 1rem;
+    border-inline-start: 3px solid #4574a7;
+    font: bold clamp(1.35rem, 3vw, 1.9rem)/1.35 Georgia, serif;
+  }
+</style>
+</head>
+<body><div class="reading-line" aria-hidden="true"></div><a class="skip" href="#book">Skip to content</a>
+<header class="wrap mast"><a class="wordmark" href="#book"><img src="assets/favblue.svg" width="34" height="34" alt=""> Michael Jann</a><nav aria-label="Main"><a href="#class">Classes</a><a href="#reels">Reels</a><a href="#film">Film</a><a href="#about">About</a><a class="contactlink" href="#inquiry">Get in touch</a></nav></header>
+<main>
+<section class="cover" id="book">
+<div class="wrap hero">
+<div class="hero-copy">
+  <!-- <p class="label stamp">The forthcoming book</p> -->
+  <!-- <p class="label stamp">Comedy Writer</p> -->
+
+  <h1 class="book-title"><img src="assets/book-lettering.png" width="2048" height="781" alt="Misbehave on Page One"></h1>
+  <p class="byline">By Michael Jann</p>
+  <!-- <p class="lead">Ten lessons in writing comedy from an Emmy-nominated writer who spent 22 years putting jokes in Jay Leno’s mouth.</p> -->
+   <p class="lead">Lessons in comedy writing from an Emmy-nominated writer who spent 24 years writing for The Tonight Show with Jay Leno and Jimmy Fallon.</p>
+  <div class="actions"><a class="button" href="#mission">Mission Statement</a><a class="textlink" href="#class">Explore the class</a></div>
+</div>
+<div class="field-photo">
+  <!-- <figure class="portrait"><img src="assets/michael-thinking.webp" width="1364" height="2048" alt="Michael Jann leaning forward, hands under his chin, considering his next line"><figcaption>Michael Jann</figcaption></figure> -->
+  <figure class="portrait"><img src="assets/UCLApro.png" width="1364" height="2048" alt="Michael Jann leaning forward, hands under his chin, considering his next line"><figcaption>Michael Jann</figcaption></figure>
+</div>
+</div></section>
+<section class="stats" aria-label="Michael’s writing career"><div class="wrap"><p><b>22 years</b><span>Writing for Jay Leno</span></p><p><b>10,000</b><span>Jokes told on air</span></p><p><b>10 years</b><span>Teaching at UCLA Extension</span></p></div></section>
+<section id="mission" aria-labelledby="mission-title">
+  <div class="wrap mission-copy">
+    <h2 id="mission-title">MISBEHAVE ON PAGE ONE</h2>
+    <p>After decades of making people laugh for a living, my passion is helping writers discover the storytelling principles that make audiences laugh, cry, care—and keep turning the page.</p>
+    <p>For 24 years at <i>The Tonight Show</i>, writing for both Jay Leno and Jimmy Fallon, I had the ultimate test of my writing: a live studio audience—and millions of viewers at home.</p>
+    <p>And here’s one of the most valuable lessons I learned:</p>
+    <p class="mission-lesson">We’re not in <em>show</em> business. We&#39;re in the <em>reaction</em> business.</p>
+    <p>If the audience laughs, it&#39;s funny. If they cry, it&#39;s sad. What matters isn’t what you think of your writing. It’s how your audience reacts to it.</p>
+    <p>Through my class at UCLA Extension, <i>How To Write Funny Compelling Scripts That Don’t Suck</i>, and my book, <i>Misbehave On Page One</i>, my mission is to demystify the art of storytelling and share practical, proven techniques that help screenwriters, novelists, and memoirists create characters, conflicts, and stories that pull people in—on page one.</p>
+    <p>My UCLA students often tell me that what they love most about my course is that they learn ten things no one else teaches.</p>
+  </div>
+</section>
+<section class="quote-section" aria-label="Jay Leno on the book"><div class="wrap quote-layout"><div class="recommendation"><p class="label">On the book</p><blockquote>“With this book Mike can give you his decades of experience on how he did it. <em>I highly recommend it.”</em></blockquote>
+<p class="quote-credit"><strong>— Jay Leno</strong></p>
+<details><summary>Read Jay’s full recommendation</summary><p>“In a world where most Comedy Writing jobs last anywhere from 13 weeks to three or four years, Mike Jann worked with me for 22 years. Good comedy writers are hard to find; finding one that consistently turn out product for that long is pretty much the Holy Grail. To make it in this business you have to think funny, that’s the easy part for you because it comes naturally. With this book Mike can give you his decades of experience on how he did it. I highly recommend it.”</p></details></div></div></section>
+<section id="reels" class="reels"><div class="wrap"><p class="label"><span class="playicon">▶</span> Screenwriting on Instagram</p><div class="feature"><a class="feature-img" href="https://www.instagram.com/reel/DfUe0OPRa9Y/" aria-label="Watch the Malcolm in the Middle reel on Instagram"><img src="assets/post-05.jpg" alt="Reel cover showing Lois and Hal from Malcolm in the Middle" loading="lazy"><span class="play">▶</span></a><div><p class="count">70K views</p><h2>Follow me on Instagram</h2><p>Listen to the line. Then look at everything Hal had to do before he said it. Michael breaks down the writing behind a classic <i>Malcolm in the Middle</i> scene.</p><a class="button light" href="https://www.instagram.com/reel/DfUe0OPRa9Y/">Watch the reel</a></div></div>
+<div class="gallery-head"><h3>More from the writers’ room</h3><a href="https://www.instagram.com/michaellawrencejann/">Follow Michael</a></div><div class="gallery" id="reel-shelf"><a class="card" href="https://www.instagram.com/reel/DgF_bDuxwrq/" data-caption="Great stories aren’t about WHAT happens. They’re about WHO it happens to.
+I Play Rocky is a perfect example.
+Sylvester Stallone didn’t just WRITE a story about an underdog who refuses to give up. He LIVED one.
+And that’s what makes this incredible true story so compelling.
+WRITERS: Want to make your screenplay unforgettable? Give us a character we can’t help rooting for.
+And if you’re a writer or actor chasing a seemingly impossible dream, this movie is for you.
+🎬 Michael Jann | Emmy-nominated comedy writer | 24 years writing for The Tonight Show with Jay Leno &amp; Jimmy Fallon | Screenwriting instructor, UCLA Extension (UCLAx) | Author of Misbehave On Page One
+
+#IPlayRocky #SylvesterStallone #Screenwriting #Storytelling #Rocky"><img loading="lazy" src="assets/post-01.jpg" alt=""><span>I Play Rocky</span></a>
+<a class="card" href="https://www.instagram.com/reel/Df4kG58BUYr/" data-caption="Want to write scenes with better conflict? Give two dogs one bone. 🦴🐕
+Every scene should move your protagonist closer to their goal—or further away.
+In Bridesmaids, Kristen Wiig and Rose Byrne demonstrate this brilliantly, fighting over a microphone. But what they’re REALLY fighting over is something much more important.
+I spent 24 years writing for The Tonight Show with Jay Leno and Jimmy Fallon. For ten years, I’ve taught screenwriting at UCLA-Extension (How to Write Funny Compelling Scripts That Don’t Suck”. Here’s one of my favorite secrets to writing compelling scenes.
+Bad dog, Annie. Bad dog! 😂
+
+#Screenwriting #WritingTips #ComedyWriting #Bridesmaids #ScreenwritingTips"><img loading="lazy" src="assets/post-02.jpg" alt=""><span>Bridesmaids</span></a>
+<a class="card" href="https://www.instagram.com/reel/DfpHT0PhU14/" data-caption="Want to introduce an unforgettable comedy character? Start with MISBEHAVIOR.
+In Netflix’s Nobody Wants This, Kristen Bell’s Joanne gives us a masterclass in how to introduce a character—and make us fall in love with her immediately.
+The secret? A simple structure I call A-B-C:
+A — Already trying to Attain something.
+B — Blocked.
+C — Choice. Hopefully, Misbehavior!
+After 24 years writing for The Tonight Show with Jay Leno and Jimmy Fallon, I can tell you: Great comedy starts with characters behaving badly.
+Watch how Joanne does it. Brilliant.
+
+#Screenwriting #ComedyWriting #NobodyWantsThis #WritingTips #Comedy"><img loading="lazy" src="assets/post-03.jpg" alt=""><span>Nobody Wants This</span></a>
+<a class="card" href="https://www.instagram.com/reel/Dfj9qpzBn2_/" data-caption="Want to write a FUNNY breakup scene? Here’s a trick: Make the person doing the dumping calm and reasonable—and the person getting dumped act like a BABY.
+Look at Legally Blonde and Forgetting Sarah Marshall. Two classic breakup scenes. Same comedy-writing principle.
+I spent 23 years writing for The Tonight Show with Jay Leno, and here’s something I learned: Comedy works best when your protagonist is part of the problem.
+If the person doing the dumping is cruel, it’s a drama. But if they’re perfectly reasonable, the person having the meltdown looks ridiculous.
+That’s comedy.
+And maybe a little life advice, too. 😂
+
+#ComedyWriting #Screenwriting #WritingTips #RomCom #LegallyBlonde"><img loading="lazy" src="assets/post-04.jpg" alt=""><span>Writing the breakup</span></a>
+<a class="card" href="https://www.instagram.com/reel/DfUe0OPRa9Y/" data-caption="Want to write funnier dialogue? Stop trying to write funny lines.
+Here’s a secret I learned from 23 years writing comedy for The Tonight Show with Jay Leno &amp; Jimmy Fallon, and teaching screenwriting at UCLA-Extension for ten years:
+Great comedy isn’t always about what characters SAY. It’s about what they DO.
+The classic light-bulb scene from Malcolm in the Middle is a masterclass in comedy writing. One ordinary line becomes hilarious because of everything that happens BEFORE it.
+Don’t try to write funny dialog. Create situations that MAKE dialog funny.
+
+#Screenwriting #ComedyWriting  #WritingTips #malcolminthemiddle #dialog"><img loading="lazy" src="assets/post-05.jpg" alt=""><span>Malcolm in the Middle</span></a>
+<a class="card" href="https://www.instagram.com/reel/DfCrwCHRhv9/" data-caption="🎬 Want to write unforgettable characters?
+Make them unpredictable—but in a predictable way.
+I call this writing trick RED CARD / BLACK CARD. Because playing cards are either red or black— there’s no In-between.  And Roy Kent and Keeley from Ted Lasso are perfect examples.
+Whatever emotion your character is expressing, go ALL IN. No halfway measures.
+✍️ I wrote for The Tonight Show for 24 years— Jay Leno and Jimmy Fallon—and I’ve taught screenwriting at UCLA Extension for 10 years.
+Follow me for more storytelling tricks from my upcoming book, Misbehave On Page One.#screenwriting #comedy #movies #screenwriters #tedlasso"><img loading="lazy" src="assets/post-06.jpg" alt=""><span>Red card / black card</span></a>
+<a class="card" href="https://www.instagram.com/reel/Dew1zHjRbMy/" data-caption="Who saves the hero when all hope seems lost?
+Sometimes, it’s the LAST person you’d expect.
+I call this character The Unexpected Coach.
+From Bridesmaids to Bad Moms, Barbie to Wedding Crashers, some of the best storytelling advice comes from the most outrageous characters.
+And sometimes, the worst role model turns out to be the best teacher.
+
+I wrote for The Tonight Show for 24 years — Jay Leno and Jimmy Fallon. For the past 10 years, I’ve taught screenwriting at UCLA Extension.  michael@michaeljann.com
+
+#screenwriting #movies #comedy #barbie #screenwritingtips"><img loading="lazy" src="assets/post-07.jpg" alt=""><span>The unexpected coach</span></a>
+<a class="card" href="https://www.instagram.com/reel/DePC6vVB0p0/" data-caption="A drug dealer. A fake family. A real screenwriting lesson.
+Before the plot of We’re the Millers even gets going, we know exactly what’s wrong with David:
+He’s a selfish jerk who thinks family doesn’t matter.
+Then the movie gives him a fake family — and forces him to discover that it does.
+That’s why I love identifying the Misbehavior on Page One.
+Show us what’s wrong with your character early — and you’ve already shown us where the movie needs to go.
+So what’s the Misbehavior on Page One of YOUR script?
+
+#Screenwriting #comedy #WereTheMillers #Screenwriter #WritingTips"><img loading="lazy" src="assets/post-08.jpg" alt=""><span>We’re the Millers</span></a>
+<a class="card" href="https://www.instagram.com/reel/DeJ6oE3xDT8/" data-caption="You think The Bachelor is ridiculous? Good. Write about it. 💘 Screenwriter Nicole Henrich did it in The Wrong Paris, and the joke ends up on her heroine.
+I wrote for The Tonight Show with Jay Leno for 23 years and The Tonight Show Starring Jimmy Fallon for a year. More than 10,000 of my jokes have been told on air. I’ve also spent 10 years teaching screenwriting at UCLA Extension.
+Now I make these reels to share what I’ve learned about writing funny, compelling scripts that don’t suck.  My book, coming soon, is “Misbehave On Page One”.
+
+#screenwriting #comedy #thewrongparis #janeendamian #nicolehenrich"><img loading="lazy" src="assets/post-09.jpg" alt=""><span>The Wrong Paris</span></a>
+<a class="card" href="https://www.instagram.com/reel/Dd9C4u5xreo/" data-caption="Want to write a movie scene audiences will remembers for years?
+Make your character do the LAST THING they’d ever want to do.
+In The Proposal, Margaret would rather bully, threaten, manipulate —  even get deported — than be vulnerable.
+So what does the screenplay force her to do?
+Get down on her knees. On a public sidewalk. And ask Ryan Reynolds to marry her.
+That’s why the scene work.
+When you get to the CHOICE in your scene, don’t ask, “What would my character do?”
+Ask: What’s the LAST THING my they’d ever want to do?
+And make ‘em do it.
+I wrote for The Tonight Show with Jay Leno for 23 years and The Tonight Show Starring Jimmy Fallon. More than 10,000 of my jokes have been told on air. I’ve also spent 10 years teaching screenwriting at UCLA Extension.
+I make these reels to share the screenwriting lessons I wish somebody had taught me when I started.
+
+#Screenwriting #ScreenwritingTips #TheProposal #SandraBullock #RyanReynolds Screenwriter WritingTips"><img loading="lazy" src="assets/post-10.jpg" alt=""><span>The Proposal</span></a></div><div class="shelf-tools" hidden><button type="button" data-step="-1" aria-controls="reel-shelf">Previous reels</button><button type="button" data-step="1" aria-controls="reel-shelf">Next reels</button></div><p class="live"><a href="https://www.instagram.com/michaellawrencejann/reels/">See all reels on Instagram</a></p></div></section>
+<section class="wrap workshop" id="class"><div class="class-photo"><img src="assets/original-00.jpg" loading="lazy" alt="Michael smiling"></div><div><p class="label">The writing workshop</p><h2>Misbehave<br>in class.</h2><p class="sub">10 weeks · 8–12 writers</p><p>Wouldn’t it be great if there was a screenwriting class taught by a real comedy writer? Well, now
+there is.</p><p>I’ve spent a decade teaching screenwriting at UCLA-Extension. I love seeing the light go on in
+students’ eyes the moment their scenes finally click.</p>
+<details><summary>How the workshop works</summary><blockquote>“No boring notes — I will tell you to your face!”</blockquote><p>
+  Each week, you’ll write a short 1-3 page scene based on a prompt I give you. Then the following
+week, in class, we’ll do table reads of your “horrible” first drafts. In my opinion, this is the best
+way to learn screenwriting.
+</p></details><a class="button" href="#inquiry">Find Out About Upcoming Classes</a></div></section>
+<section class="film" id="film"><div class="wrap film-grid"><div><p class="label">The animated short</p><h2>Bug Therapy</h2>
+    
+  <p>It's a story about a mosquito who faints at the sight of blood. </p>
+
+  <p>
+    And her name is Citronella.
+  </p>
+
+  <p>
+    She's trying to get up the courage to go to group therapy for the first time. <b>Megan Trainor</b> plays Citronella.<br>
+  <b>Dr. Phil</b>  plays her therapist, Dr. Pill. <br>
+  Also starring <b>Sterling K. Brown</b>, <b>Jay Leno</b> and <b>Tom Green</b>.
+ </p>
+ <p>
+  Endorsed by the National Alliance on Mental Illness (NAMI), <i>Bug Therapy</i>  has been viewed
+hundreds of thousands of times.
+ </p>
+  <p>
+    Directed by Dreamworks veteran <b>Jason Reisig</b>  (Shrek, Smallfoot). Produced by Randy
+Mills and Co-Produced by Eric Bergman.
+  </p>
+
+  <p>
+    Written by Michael Jann and Michele Jourdan. (We voice the Dysfunctional Dragonfly
+couple!)
+  </p>
+  
+  <div class="actions"><a class="button" href="https://www.bugtherapy.film/">Visit the film website</a><a class="textlink" href="https://www.youtube.com/watch?v=U6n7aMfxKec">Watch on YouTube</a></div></div><a class="film-screen" id="film-player" href="https://www.youtube.com/watch?v=U6n7aMfxKec" aria-label="Play the Bug Therapy video"><img src="assets/bug-therapy.png" alt="Bug Therapy video thumbnail" loading="lazy"><span class="play">▶</span></a></div></section>
+
+
+
+<section class="wrap bio" id="about"><div><p class="label">About Michael</p><h2>Behind the jokes.</h2>
+  
+  <p>Michael Jann is a screenwriter and Emmy-nominated late-night comedy writer for <i>The
+Tonight Show with Jay Leno</i> and <i>The Tonight Show Starring Jimmy Fallon</i>. Writing the monologue was
+his dream job. It took him ten years as an advertising copywriter in New York, Boston, and
+Philadelphia to get there (he took the scenic route). It was in advertising that he learned the
+importance of timing, brevity—and never giving up.</p>
+
+<p>
+  Once in Hollywood, he realized something, Screenplays and jokes have a lot in common:
+structure, timing – and most importantly: <i>Misbehavior</i>.
+</p>
+
+<p>
+  Michael and his wife/writing partner Michele Jourdan wrote and co-produced an
+animated short film, <i>Bug Therapy</i> (see above). It’s a story about a mosquito who faints at
+the sight of blood. The film stars Meghan Trainor, Dr. Phil, Jay Leno, Sterling K. Brown,
+and Tom Green.
+</p>
+  <p>
+    For the past ten years, Michael’s been an instructor at UCLA Extension where he teaches
+a course he created called, <i>How To Write Funny Compelling Scripts That Don’t Suck</i> . His
+forthcoming book, <i>Misbehave on Page One</i>, grew out of that class and collects ten of his
+“no-one-else-teaches-this” insights.
+  </p>
+
+
+  <!-- <p>Michael Jann is an Emmy-nominated late-night comedy writer for <i>The Tonight Show with Jay Leno</i> and <i>The Tonight Show Starring Jimmy Fallon</i>.</p><p>At UCLA Extension he teaches “How To Write Funny Compelling Scripts That Don’t Suck.” His forthcoming book, <i>Misbehave on Page One</i>, grew out of that class and collects ten of his “no-one-else-teaches-this” insights.</p><p>Michael is also an inventor. (Nothing just yet.) Today he lives in Austin, Texas, with his wife and writing partner, Michele Jourdan.</p> -->
+
+</div>
+
+<figure><img loading="lazy" src="assets/mikeandmichele.jpg" alt="Michael and Michele sharing a laugh outdoors"><figcaption>Mike's the pretty one; Michele’s the smart one.</figcaption></figure></section>
+</main><footer id="contact"><div class="wrap"><div class="contact-layout"><div><p class="label">Contact Michael</p><h2>Any Questions?</h2><a class="email" href="mailto:michael@michaeljann.com">michael@michaeljann.com</a></div><form aria-labelledby="inquiry-heading" id="inquiry" name="michael-jann-inquiry" method="POST" data-netlify="true" netlify-honeypot="website" action="/thanks.html">
+<input type="hidden" name="form-name" value="michael-jann-inquiry">
+<h3 id="inquiry-heading">Write to Michael</h3><div class="form-fields"><label>First name<input name="first-name" autocomplete="given-name" required></label><label>Last name<input name="last-name" autocomplete="family-name" required></label><label>Email<input type="email" name="email" autocomplete="email" required></label><label>Questions &amp; comments<textarea name="message" rows="4" required></textarea></label></div><label hidden>Leave this empty<input name="website" tabindex="-1" autocomplete="off"></label><button class="button light" type="submit">Send inquiry</button></form></div><div class="footlinks"><a href="https://www.instagram.com/michaellawrencejann/">Instagram</a><a href="https://www.facebook.com/profile.php?id=61591398197732">Facebook</a><a href="https://michaeljann.substack.com/">Substack</a><a href="#book">Back to top</a></div></div><p class="studio-imprint">Site by <a href="https://www.maxjann.com/web">Jann Software</a></p></footer>
+<dialog id="viewer" aria-labelledby="reel-title"><div class="modalbar"><strong id="reel-title">Reel</strong><button id="close" aria-label="Close reel">Close ×</button></div><div id="embed"></div><div class="modalfoot"><a id="direct">Open on Instagram</a><details><summary>Read caption</summary><p id="caption"></p></details></div></dialog>
+</body></html>

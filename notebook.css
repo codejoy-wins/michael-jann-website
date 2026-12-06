@@ -496,6 +496,10 @@ footer .footlinks a:hover {
 }
 
 @media (max-width: 700px) {
+  /* Keep black lettering readable across the stacked book cover. */
+  .cover::before {
+    background: linear-gradient(90deg, #fff 0%, #f6f6f6 45%, #b0b0b0 100%);
+  }
   .hero {
     grid-template-columns: 1fr;
     gap: 28px;
